@@ -61,12 +61,12 @@ export default function App() {
       <div className="container">
         <div className="controls">
           <textarea
-            placeholder="📦 Parcel ID-ները (օր. A-14-Head, B-12-Body...)"
+            placeholder="📦 Parcel ID-ները"
             value={parcels}
             onChange={(e) => setParcels(e.target.value)}
           />
           <textarea
-            placeholder="📍 Տեղադրություններ (օր. Shelf 1, Shelf 2...)"
+            placeholder="📍 Տեղադրություններ  (օր. A-14-Head, B-12-Body...)"
             value={locations}
             onChange={(e) => setLocations(e.target.value)}
           />
@@ -74,7 +74,7 @@ export default function App() {
 
         <div className="controls">
           <button onClick={combineAndSort}>Համադրել և դասավորել</button>
-          <button onClick={resetAll} className="secondary">🔄 Մաքրել ամեն ինչ</button>
+          <button onClick={resetAll} className="secondary">🔄 Ջնջել ամբողջը</button>
         </div>
 
         <table>
