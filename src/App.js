@@ -141,7 +141,7 @@ export default function App() {
 						onChange={(e) => setParcels(e.target.value)}
 					/>
 					<textarea
-						placeholder="📍 Տեղադրություններ (օր. A-14-Head, B-12-Body...)"
+						placeholder="📍 Դարակները (օր. A-14-Head, B-12-Body...)"
 						value={locations}
 						onChange={(e) => setLocations(e.target.value)}
 					/>
